@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Приглашение</title>
+    <style>
+        body { 
+            background-color: #f4f2ef; /* Благородный бежевый, не яркий */
+            display: flex; justify-content: center; align-items: center; 
+            min-height: 100vh; margin: 0; font-family: 'Times New Roman', serif;
+        }
+        .card { 
+            background: #ffffff; padding: 60px 40px; text-align: center; 
+            border: 1px solid #dcdcdc; max-width: 400px;
+        }
+        h1 { font-size: 2rem; color: #4a4a4a; font-weight: normal; margin-bottom: 10px; }
+        .date { font-size: 1.2rem; color: #7a7a7a; margin-bottom: 40px; }
+        .cal { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; color: #4a4a4a; }
+        .highlight { border: 1px solid #4a4a4a; border-radius: 50%; width: 30px; height: 30px; line-height: 30px; margin: auto; }
+        .venue { margin-top: 40px; color: #7a7a7a; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Азамат & Эльвира</h1>
+        <div class="date">18 июля 2026</div>
+        
+        <div class="cal">
+            <div>Пн</div><div>Вт</div><div>Ср</div><div>Чт</div><div>Пт</div><div>Сб</div><div>Вс</div>
+            <div></div><div></div><div>1</div><div>2</div><div>3</div><div>4</div><div>5</div>
+            <div>6</div><div>7</div><div>8</div><div>9</div><div>10</div><div>11</div><div>12</div>
+            <div>13</div><div>14</div><div>15</div><div>16</div><div>17</div>
+            <div class="highlight">18</div>
+            <div>19</div><div>20</div><div>21</div><div>22</div><div>23</div><div>24</div><div>25</div>
+        </div>
+        
+        <div class="venue">Ресторан «Хванчкара», Балашиха</div>
+    </div>
+</body>
+</html>
